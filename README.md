@@ -10,7 +10,7 @@ Idea: what would be an alien dashboard that monitors extraterrestrial activities
 ![dataviz sreenshot](https://github.com/AntonelloManenti/MavenSpaceChallenge/blob/main/media/Maven_02.PNG)
 
 ## Game play
-Short presentation of the dashboard on [Youtube].
+Short presentation of the dashboard on [Youtube](https://public.tableau.com/app/profile/antonellomanenti/viz/Thehistoryofspacelaunches/Thehistoryofspacelaunches).
 
 ## Links
 [Notebook on Colab] | [Interactive dashboard in Tableau] | [Challenge information & data source]
