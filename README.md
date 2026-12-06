@@ -13,7 +13,7 @@ Idea: what would be an alien dashboard that monitors extraterrestrial activities
 Short presentation of the dashboard on [Youtube](https://public.tableau.com/app/profile/antonellomanenti/viz/Thehistoryofspacelaunches/Thehistoryofspacelaunches).
 
 ## Links
-[Notebook on Colab] | ![Interactive dashboard in Tableau(https://public.tableau.com/app/profile/antonellomanenti/viz/Thehistoryofspacelaunches/Thehistoryofspacelaunches)] | [Challenge information & data source]
+[Notebook on Colab](https://colab.research.google.com/drive/1v4wcpv-E1Yoobwn3QiCm2bt1D2FaZH2L?usp=sharing) | [Interactive dashboard in Tableau](https://public.tableau.com/app/profile/antonellomanenti/viz/Thehistoryofspacelaunches/Thehistoryofspacelaunches) | [Challenge information & data source](https://mavenanalytics.io/blog/maven-space-challenge)
 
 ## Tools
 OpenRefine - Python - Tableau
